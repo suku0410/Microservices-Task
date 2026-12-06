@@ -1,4 +1,4 @@
-# ---- order-service ----
+# ---- gateway-service ----
 # Lightweight official Node.js LTS image
 FROM node:18-alpine
 
@@ -14,10 +14,10 @@ RUN npm install --omit=dev
 # Copy the rest of the source code
 COPY . .
 
-ENV PORT=3002
+ENV PORT=3003
 
 # Port this service listens on
-EXPOSE 3002
+EXPOSE 3003
 
 # Start the service
 CMD ["node", "index.js"]
