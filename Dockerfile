@@ -1,4 +1,4 @@
-# ---- user-service ----
+# ---- product-service ----
 # Lightweight official Node.js LTS image
 FROM node:18-alpine
 
@@ -14,10 +14,10 @@ RUN npm install --omit=dev
 # Copy the rest of the source code
 COPY . .
 
-ENV PORT=3000
+ENV PORT=3001
 
 # Port this service listens on
-EXPOSE 3000
+EXPOSE 3001
 
 # Start the service
 CMD ["node", "index.js"]
